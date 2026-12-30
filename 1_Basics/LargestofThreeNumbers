@@ -1,0 +1,11 @@
+a,b,c=map(int,input("Enter three numbers:").split())
+if a>b:
+    if a>c:
+        print(f"{a} is Largest Number")
+    else:
+        print(f"{c} is Largest Number")
+else:
+    if b>c:
+        print(f"{b} is Largest Number")
+    else:
+        print(f"{c} is Largest Number")
